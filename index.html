@@ -1,0 +1,449 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:w="urn:schemas-microsoft-com:office:word"
+xmlns:st1="urn:schemas-microsoft-com:office:smarttags"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=ProgId content=FrontPage.Editor.Document>
+<meta name=Generator content="Microsoft FrontPage 4.0">
+<meta name=Originator content="Microsoft Word 11">
+<link rel=File-List href="index_archivos/filelist.xml">
+<link rel=Edit-Time-Data href="index_archivos/editdata.mso">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+w\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
+<title>Análisis Numérico</title>
+<o:SmartTagType namespaceuri="urn:schemas-microsoft-com:office:smarttags"
+ name="PersonName"/>
+<o:SmartTagType namespaceuri="urn:schemas-microsoft-com:office:smarttags"
+ name="metricconverter"/>
+<!--[if gte mso 9]><xml>
+ <w:WordDocument>
+  <w:SpellingState>Clean</w:SpellingState>
+  <w:GrammarState>Clean</w:GrammarState>
+  <w:HyphenationZone>21</w:HyphenationZone>
+  <w:ValidateAgainstSchemas/>
+  <w:SaveIfXMLInvalid>false</w:SaveIfXMLInvalid>
+  <w:IgnoreMixedContent>false</w:IgnoreMixedContent>
+  <w:AlwaysShowPlaceholderText>false</w:AlwaysShowPlaceholderText>
+  <w:BrowserLevel>MicrosoftInternetExplorer4</w:BrowserLevel>
+ </w:WordDocument>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <w:LatentStyles DefLockedState="false" LatentStyleCount="156">
+ </w:LatentStyles>
+</xml><![endif]--><!--[if !mso]><object
+ classid="clsid:38481807-CA0E-42D2-BF39-B33AF135CC4D" id=ieooui></object>
+<style>
+st1\:*{behavior:url(#ieooui) }
+</style>
+<![endif]-->
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Helvetica;
+	panose-1:2 11 6 4 2 2 2 2 2 4;
+	mso-font-charset:0;
+	mso-generic-font-family:swiss;
+	mso-font-pitch:variable;
+	mso-font-signature:536902279 -2147483648 8 0 511 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{mso-style-parent:"";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+a:link, span.MsoHyperlink
+	{color:blue;
+	text-decoration:underline;
+	text-underline:single;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:purple;
+	text-decoration:underline;
+	text-underline:single;}
+p
+	{mso-margin-top-alt:auto;
+	margin-right:0cm;
+	mso-margin-bottom-alt:auto;
+	margin-left:0cm;
+	mso-pagination:widow-orphan;
+	font-size:12.0pt;
+	font-family:"Times New Roman";
+	mso-fareast-font-family:"Times New Roman";}
+span.SpellE
+	{mso-style-name:"";
+	mso-spl-e:yes;}
+@page Section1
+	{size:612.0pt 792.0pt;
+	margin:70.85pt 3.0cm 70.85pt 3.0cm;
+	mso-header-margin:35.4pt;
+	mso-footer-margin:35.4pt;
+	mso-paper-source:0;}
+div.Section1
+	{page:Section1;}
+ /* List Definitions */
+ @list l0
+	{mso-list-id:1401753918;
+	mso-list-type:hybrid;
+	mso-list-template-ids:-141787680 -274007142 -121457264 -211010096 -1113129144 156508484 -1484992504 1386537460 -626905502 -908826394;}
+@list l0:level1
+	{mso-level-tab-stop:36.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level2
+	{mso-level-tab-stop:72.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level3
+	{mso-level-tab-stop:108.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level4
+	{mso-level-tab-stop:144.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level5
+	{mso-level-tab-stop:180.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level6
+	{mso-level-tab-stop:216.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level7
+	{mso-level-tab-stop:252.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level8
+	{mso-level-tab-stop:288.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l0:level9
+	{mso-level-tab-stop:324.0pt;
+	mso-level-number-position:left;
+	text-indent:-18.0pt;}
+@list l1
+	{mso-list-id:2099322479;
+	mso-list-template-ids:-1669840678;}
+ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+<!--[if gte mso 10]>
+<style>
+ /* Style Definitions */
+ table.MsoNormalTable
+	{mso-style-name:"Tabla normal";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	mso-style-noshow:yes;
+	mso-style-parent:"";
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-ansi-language:#0400;
+	mso-fareast-language:#0400;
+	mso-bidi-language:#0400;}
+table.MsoTableGrid
+	{mso-style-name:"Tabla con cuadrícula";
+	mso-tstyle-rowband-size:0;
+	mso-tstyle-colband-size:0;
+	border:solid windowtext 1.0pt;
+	mso-border-alt:solid windowtext .5pt;
+	mso-padding-alt:0cm 5.4pt 0cm 5.4pt;
+	mso-border-insideh:.5pt solid windowtext;
+	mso-border-insidev:.5pt solid windowtext;
+	mso-para-margin:0cm;
+	mso-para-margin-bottom:.0001pt;
+	mso-pagination:widow-orphan;
+	font-size:10.0pt;
+	font-family:"Times New Roman";
+	mso-ansi-language:#0400;
+	mso-fareast-language:#0400;
+	mso-bidi-language:#0400;}
+</style>
+<![endif]-->
+<meta name=Template
+content="C:\Archivos de programa\Microsoft Office\Office\HTML.DOT">
+<!--[if gte mso 9]><xml>
+ <o:shapedefaults v:ext="edit" spidmax="36866"/>
+</xml><![endif]--><!--[if gte mso 9]><xml>
+ <o:shapelayout v:ext="edit">
+  <o:idmap v:ext="edit" data="1"/>
+ </o:shapelayout></xml><![endif]-->
+</head>
+
+<body bgcolor=white background=Image20.gif lang=ES link=blue vlink=purple
+style='tab-interval:36.0pt'>
+
+<div class=Section1>
+
+<div align=center>
+
+<table class=MsoNormalTable border=1 cellspacing=1 cellpadding=0 width=934
+ style='width:700.5pt;mso-cellspacing:.7pt;background:#3399FF;border:outset black 1.0pt;
+ mso-border-alt:outset black .75pt;mso-padding-alt:3.0pt 3.0pt 3.0pt 3.0pt;
+ mso-border-insideh:.75pt outset black;mso-border-insidev:.75pt outset black'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td style='border:inset black 1.0pt;mso-border-alt:inset black .75pt;
+  padding:3.0pt 3.0pt 3.0pt 3.0pt'>
+  <p align=right style='text-align:right'><b><span lang=ES-MX style='font-size:
+  10.0pt;font-family:Helvetica;color:white;mso-ansi-language:ES-MX'>DEPARTAMENTO
+  DE MATEMATICA - <span class=SpellE>FCEyN</span> - UBA</span></b><span
+  lang=ES-MX style='mso-ansi-language:ES-MX'><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p align=center style='text-align:center'><b><span style='font-size:20.0pt;
+color:navy'>Análisis Numérico<o:p></o:p></span></b></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span lang=EN-US
+style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p align=center style='text-align:center'><span lang=ES-MX style='font-size:
+13.5pt;color:#3366FF;mso-ansi-language:ES-MX'>IMPORTANTE:</span><span
+lang=ES-MX style='font-size:13.5pt;mso-ansi-language:ES-MX'> Se recuerda que es
+obligatoria la lectura de las </span><span lang=EN-US style='mso-ansi-language:
+EN-US'><a href="http://www.dm.uba.ar/varios/normseg.html"><span lang=ES-MX
+style='font-size:13.5pt;mso-ansi-language:ES-MX'>Normas de Higiene y Seguridad</span></a></span><span
+lang=ES-MX style='mso-ansi-language:ES-MX'><o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span lang=EN-US
+style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<div align=center>
+
+<table class=MsoNormalTable border=1 cellspacing=1 cellpadding=0 width=613
+ style='width: 459.75pt; mso-cellspacing: .7pt; background-color: #CCECFF; background-repeat: repeat; background-attachment: scroll; mso-padding-alt: 0cm 0cm 0cm 0cm; mso-border-insideh: .75pt outset windowtext; mso-border-insidev: .75pt outset windowtext; background-position: 0% 50%' height="176">
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes;mso-yfti-lastrow:yes'>
+  <td width=605 style='width: 453.75pt; padding: .75pt' height="172">
+  <p align=center style='text-align:center'><b><span lang=ES-MX
+  style='font-size:18.0pt;mso-ansi-language:ES-MX'>&nbsp;</span></b><b><span
+  lang=ES-MX style='font-size:18.0pt;font-family:Arial;mso-ansi-language:ES-MX'>
+  NOVEDADES</span></b></p>
+  <p><b>&nbsp;</b><b><span style='font-size:10.0pt;font-family:Arial'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><font face="Arial" size="4">&nbsp;Para
+  presentar los programas&nbsp;</font></b><font face="Arial" size="4"><span lang=ES-MX style='mso-ansi-language:ES-MX'>
+  pueden acercarse los dias:</span></font></p>
+  <p><span style="mso-ansi-language: ES-MX" lang="ES-MX"><font face="Arial" size="4">&nbsp;&nbsp;
+  Jueves 23 - Lunes 27 - Martes 28&nbsp; :&nbsp;&nbsp; de 14 a 17
+  hs.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; oficina 2086</font></span></p>
+  <p><span style="mso-ansi-language: ES-MX" lang="ES-MX"><font face="Arial" size="4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  Cualquier inconveniente escribir a : <a href="mailto:garmenta@dm.uba.ar">garmenta@dm.uba.ar</a>
+  </font></span><span lang=ES-MX style='mso-ansi-language:ES-MX'></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<p align=center style='text-align:center'><b style='mso-bidi-font-weight:normal'><span
+style='font-size:16.0pt;color:#3366FF'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/programa.html"><span
+style='color:#3366FF'>Programa de la materia y bibliografía</span></a><o:p></o:p></span></b></p>
+
+<p><b><span lang=ES-MX style='font-size:13.5pt;color:blue;mso-ansi-language:
+ES-MX'>Correlativas:</span></b><span lang=ES-MX style='font-size:13.5pt;
+color:blue;mso-ansi-language:ES-MX'> <o:p></o:p></span></p>
+
+<p><span lang=ES-MX style='font-size:13.5pt;mso-ansi-language:ES-MX'>Orientación
+Aplicada: Elementos de Cálculo Numérico, Medida y probabilidad, Análisis
+Complejo <o:p></o:p></span></p>
+
+<p><span lang=ES-MX style='font-size:13.5pt;mso-ansi-language:ES-MX'>Orientación
+Pura: Elementos de Cálculo Numérico, Análisis Real.<span style='color:blue'> </span><o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span lang=EN-US
+style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p align=center style='text-align:center'><b><span lang=ES-MX style='font-size:
+13.5pt;color:blue;mso-ansi-language:ES-MX'>Docentes - Horarios – Aulas <o:p></o:p></span></b></p>
+
+<div align=center>
+
+<table class=MsoNormalTable border=1 cellspacing=1 cellpadding=0 width=826
+ style='width:619.5pt;mso-cellspacing:.7pt;background:#0066FF;mso-padding-alt:
+ 3.75pt 3.75pt 3.75pt 3.75pt;mso-border-insideh:.75pt outset windowtext;
+ mso-border-insidev:.75pt outset windowtext'>
+ <tr style='mso-yfti-irow:0;mso-yfti-firstrow:yes'>
+  <td width="12%" style='width:12.52%;background:#66CCFF;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><span lang=ES-MX style='mso-ansi-language:
+  ES-MX'>Teórica <o:p></o:p></span></p>
+  </td>
+  <td width="19%" style='width:19.24%;background:#66CCFF;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><span class=SpellE><span
+  lang=ES-MX style='mso-ansi-language:ES-MX'>Ma</span></span><span lang=ES-MX
+  style='mso-ansi-language:ES-MX'>- <span class=SpellE>Ju</span>: <st1:metricconverter
+  ProductID="14 a" w:st="on">14 a</st1:metricconverter> 16<o:p></o:p></span></p>
+  </td>
+  <td width="51%" style='width:51.12%;background:#66CCFF;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><b style='mso-bidi-font-weight:
+  normal'><span lang=ES-MX style='color:navy;mso-ansi-language:ES-MX'><a
+  href="mailto:garmenta@dm.uba.ar"><span style='color:navy'>María Gabriela
+  Armentano</span></a><o:p></o:p></span></b></p>
+  </td>
+  <td width="16%" style='width:16.52%;background:#66CCFF;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><span lang=ES-MX style='mso-ansi-language:
+  ES-MX'>Aulas 10 - 6<span style='mso-spacerun:yes'>  </span><span
+  class=SpellE>Pab</span>. <span class=SpellE>I</span><o:p></o:p></span></p>
+  </td>
+ </tr>
+ <tr style='mso-yfti-irow:1;mso-yfti-lastrow:yes'>
+  <td width="12%" style='width:12.52%;background:white;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><span lang=ES-MX style='mso-ansi-language:
+  ES-MX'>Práctica <o:p></o:p></span></p>
+  </td>
+  <td width="19%" style='width:19.24%;background:white;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><span class=SpellE><span
+  lang=ES-MX style='mso-ansi-language:ES-MX'>Ma</span></span><span lang=ES-MX
+  style='mso-ansi-language:ES-MX'> -<span style='mso-spacerun:yes'>  </span><span
+  class=SpellE>Ju</span>: <st1:metricconverter ProductID="16 a" w:st="on">16 a</st1:metricconverter>
+  19<o:p></o:p></span></p>
+  </td>
+  <td width="51%" style='width:51.12%;background:white;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><b style='mso-bidi-font-weight:
+  normal'><span lang=ES-MX style='mso-ansi-language:ES-MX'>Juan Pablo <span
+  class=SpellE>Pinasco</span><o:p></o:p></span></b></p>
+  </td>
+  <td width="16%" style='width:16.52%;background:white;padding:3.75pt 3.75pt 3.75pt 3.75pt'>
+  <p align=center style='text-align:center'><span lang=ES-MX style='mso-ansi-language:
+  ES-MX'>Aulas 10 - 6<span style='mso-spacerun:yes'>  </span><span
+  class=SpellE>Pab</span>. <span class=SpellE>I</span><o:p></o:p></span></p>
+  </td>
+ </tr>
+</table>
+
+</div>
+
+<div class=MsoNormal align=center style='text-align:center'><span lang=EN-US
+style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><span
+style='mso-spacerun:yes'> </span></span></p>
+
+<p align=center style='text-align:center'><b><span lang=ES-MX style='font-size:
+13.5pt;color:blue;mso-ansi-language:ES-MX'>Inscripción</span></b><span
+lang=ES-MX style='mso-ansi-language:ES-MX'> <o:p></o:p></span></p>
+
+<p align=center style='text-align:center'><span lang=ES-MX style='font-size:
+13.5pt;mso-ansi-language:ES-MX'>Para poder ser incluido en las Actas de
+Trabajos Prácticos, en caso de aprobar los parciales, es necesario haberse inscripto,
+mediante el Sistema de Inscripciones de <st1:PersonName ProductID="la Facultad."
+w:st="on">la Facultad.</st1:PersonName><o:p></o:p></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span lang=EN-US
+style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<div class=MsoNormal align=center style='text-align:center'><a name=practicas></a><span
+lang=EN-US style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+<p align=center style='text-align:center'><b><span lang=ES-MX style='font-size:
+13.5pt;color:blue;mso-ansi-language:ES-MX'>Prácticas (en formato PDF)<o:p></o:p></span></b></p>
+
+<ol start=1 type=1>
+ <ol start=1 type=1>
+  <ol start=1 type=1>
+   <ol start=1 type=1>
+    <ol start=1 type=1>
+     <ol start=1 type=1>
+      <li class=MsoNormal style='mso-margin-top-alt:auto;mso-margin-bottom-alt:
+          auto;mso-list:l0 level6 lfo3;tab-stops:list 216.0pt'><span
+          lang=ES-MX style='mso-ansi-language:ES-MX'><a
+          href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/pract0.pdf">Práctica
+          0 </a><span style='mso-spacerun:yes'> </span></span></li>
+      <li class=MsoNormal style='color:blue;mso-margin-top-alt:auto;mso-margin-bottom-alt:
+          auto;mso-list:l0 level6 lfo3;tab-stops:list 216.0pt'><span
+          lang=ES-MX style='color:windowtext;mso-ansi-language:ES-MX'><a
+          href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/pract1.pdf">Práctica
+          1 </a><span style='mso-spacerun:yes'> </span></span><u><o:p></o:p></u></li>
+      <li class=MsoNormal style='color:blue;mso-margin-top-alt:auto;mso-margin-bottom-alt:
+          auto;mso-list:l0 level6 lfo3;tab-stops:list 216.0pt'><span
+          lang=ES-MX style='color:windowtext;mso-ansi-language:ES-MX'><a
+          href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/pract2.pdf">Práctica
+          2&nbsp; </a></span><o:p></o:p></li>
+      <li class=MsoNormal style='color:blue;mso-margin-top-alt:auto;mso-margin-bottom-alt:
+          auto;mso-list:l0 level6 lfo3;tab-stops:list 216.0pt'><span
+          lang=ES-MX style='color:windowtext;mso-ansi-language:ES-MX'><a
+          href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/pract3.pdf">Práctica
+          3&nbsp; </a></span><o:p></o:p></li>
+      <li class=MsoNormal style='color:blue;mso-margin-top-alt:auto;mso-margin-bottom-alt:
+          auto;mso-list:l0 level6 lfo3;tab-stops:list 216.0pt'><span
+          lang=ES-MX style='color:windowtext;mso-ansi-language:ES-MX'><a
+          href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/pract4.pdf">Práctica
+          4&nbsp;</a>&nbsp;&nbsp;</span><o:p></o:p></li>
+      <li class=MsoNormal style='color:blue;mso-margin-top-alt:auto;mso-margin-bottom-alt:
+          auto;mso-list:l0 level6 lfo3;tab-stops:list 216.0pt'><b><u><span
+          lang=ES-MX style='mso-ansi-language:ES-MX'>A<a
+          href="http://www.dm.uba.ar/materias/analisis_numerico/2004/2/resultados.pdf">lgunos
+          resultados a tener presente</a> .</span></u></b><b><span lang=ES-MX
+          style='mso-ansi-language:ES-MX'>..</span></b><o:p></o:p></li>
+     </ol>
+    </ol>
+   </ol>
+  </ol>
+ </ol>
+</ol>
+
+<p><span lang=EN-US style='mso-ansi-language:EN-US'><a
+href="http://www.dm.uba.ar/practicas-materias.html"><span style='text-decoration:
+none;text-underline:none'><img border=0 width=31 height=31 id="_x0000_i1031"
+src=larrw.gif></span></a><b>A <span class=SpellE>Materias</span> <span
+class=SpellE>Obligatorias</span></b> <o:p></o:p></span></p>
+
+<p><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
+
+<p><span lang=EN-US style='mso-ansi-language:EN-US'><o:p>&nbsp;</o:p></span></p>
+
+<div class=MsoNormal align=center style='text-align:center'><span lang=EN-US
+style='mso-ansi-language:EN-US'>
+
+<hr size=2 width="100%" align=center>
+
+</span></div>
+
+</div>
+
+</body>
+
+</html>
